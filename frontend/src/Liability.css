@@ -1,0 +1,13 @@
+.inputLiability{
+    padding: 12px 10px;
+    border-radius: 8px;
+}
+
+.LiabilityDiv{
+    display: flex;
+    width: 100%;
+    padding: 20px;
+    background-color: lightcoral;
+    border-radius: 8px;
+    gap: 20px;
+}
